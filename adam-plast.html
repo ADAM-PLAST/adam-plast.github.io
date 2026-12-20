@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>АДАМ-ПЛАСТ — пластиковые окна и балконы в Астане</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}body{font-family:Inter,sans-serif;color:#0F172A;background:#fff}
+h1,h2,h3,.hd{font-family:Manrope,sans-serif}
+.seg{border:1px solid #CBD5E1;padding:.5rem .8rem;font-size:.85rem;text-align:left;transition:.2s;background:#fff}
+.seg:hover{border-color:#0284C7}.seg.on{background:#0F172A;color:#fff;border-color:#0F172A}
+.rv{opacity:0;transform:translateY(24px);transition:.7s}.rv.in{opacity:1;transform:none}
+.sash{cursor:pointer;transition:.2s}.sash:hover .gl{fill:#7DD3FC}
+.dash{animation:d 1.2s linear infinite}@keyframes d{to{stroke-dashoffset:-12}}
+.grid-bg{background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:48px 48px}
+input[type=range]{accent-color:#0284C7;width:100%}
+.card{transition:.3s}.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px -20px rgba(15,23,42,.25)}
+.ph img{transition:transform .6s}.ph:hover img{transform:scale(1.08)}
+</style>
+</head>
+<body>
+<header class="fixed top-0 inset-x-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+<div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+<a href="#top" class="flex items-center gap-2 hd font-extrabold tracking-wide"><span class="text-sky-600" data-ic="window"></span>АДАМ-ПЛАСТ</a>
+<nav class="hidden md:flex gap-7 text-sm font-medium text-slate-600">
+<a href="#constructor" data-i="nav1" class="hover:text-sky-600"></a><a href="#works" data-i="nav2" class="hover:text-sky-600"></a><a href="#services" data-i="nav3" class="hover:text-sky-600"></a><a href="#contacts" data-i="nav4" class="hover:text-sky-600"></a></nav>
+<div class="flex items-center gap-3">
+<div class="text-xs font-semibold flex gap-1" id="lang"><button data-l="kz">KZ</button><span class="text-slate-300">|</span><button data-l="ru">RU</button><span class="text-slate-300">|</span><button data-l="en">EN</button></div>
+<a data-wa="measure" target="_blank" class="hidden sm:inline-block bg-sky-600 hover:bg-slate-900 transition text-white text-sm px-4 py-2" data-i="measure"></a>
+</div></div></header>
+
+<section id="top" class="relative bg-slate-900 grid-bg text-white pt-32 pb-24 overflow-hidden">
+<div class="absolute -right-24 top-20 w-96 h-96 rounded-full bg-sky-500/20 blur-3xl"></div>
+<div class="max-w-6xl mx-auto px-4 relative">
+<p class="text-sky-400 text-sm tracking-widest mb-5" data-i="tag"></p>
+<h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight max-w-4xl" data-i="h1"></h1>
+<p class="mt-6 text-slate-300 max-w-2xl text-lg" data-i="hsub"></p>
+<div class="mt-9 flex flex-wrap gap-3">
+<a href="#constructor" class="bg-sky-600 hover:bg-sky-500 transition px-7 py-3.5 font-semibold" data-i="b1"></a>
+<a data-wa="measure" target="_blank" class="border border-white/30 hover:bg-white hover:text-slate-900 transition px-7 py-3.5 font-semibold" data-i="b2"></a></div>
+<div class="mt-14 grid grid-cols-3 gap-4 max-w-2xl border-t border-white/10 pt-8">
+<div><div class="hd text-2xl sm:text-3xl font-bold text-sky-400">-45°C</div><div class="text-xs sm:text-sm text-slate-400 mt-1" data-i="st1"></div></div>
+<div><div class="hd text-2xl sm:text-3xl font-bold text-sky-400">0-0-12</div><div class="text-xs sm:text-sm text-slate-400 mt-1" data-i="st2"></div></div>
+<div><div class="hd text-2xl sm:text-3xl font-bold text-sky-400">0 ₸</div><div class="text-xs sm:text-sm text-slate-400 mt-1" data-i="st3"></div></div></div>
+</div></section>
+
+<section id="constructor" class="bg-slate-50 py-20">
+<div class="max-w-6xl mx-auto px-4">
+<h2 class="text-3xl sm:text-4xl font-extrabold rv" data-i="c_title"></h2>
+<p class="text-slate-500 mt-3 max-w-2xl rv" data-i="c_sub"></p>
+<div class="grid lg:grid-cols-2 gap-6 mt-10">
+<div class="bg-white border border-slate-200 p-4 sm:p-6 rv">
+<div class="text-xs font-semibold tracking-widest text-slate-500 mb-3" data-i="c_type"></div>
+<div id="types" class="flex flex-wrap gap-2"></div>
+<svg id="svg" viewBox="0 0 400 340" class="w-full mt-5 bg-slate-50 border border-slate-100 select-none"></svg>
+<p class="text-xs text-slate-500 mt-2" data-i="c_hint"></p>
+<div class="grid sm:grid-cols-2 gap-5 mt-5">
+<div><div class="flex justify-between text-sm"><span data-i="c_w"></span><span><input id="wn" type="number" class="w-20 border border-slate-300 px-2 py-0.5 text-right"> <span class="text-slate-400">мм</span></span></div><input id="w" type="range" min="500" max="6000" step="10"></div>
+<div><div class="flex justify-between text-sm"><span data-i="c_h"></span><span><input id="hn" type="number" class="w-20 border border-slate-300 px-2 py-0.5 text-right"> <span class="text-slate-400">мм</span></span></div><input id="h" type="range" min="500" max="2700" step="10"></div></div>
+</div>
+<div class="bg-white border border-slate-200 p-4 sm:p-6 rv flex flex-col">
+<div class="text-xs font-semibold tracking-widest text-slate-500 mb-3" data-i="c_prof"></div>
+<div id="profs" class="grid gap-2"></div>
+<div class="text-xs font-semibold tracking-widest text-slate-500 mt-6 mb-3" data-i="c_ext"></div>
+<div id="exts" class="grid sm:grid-cols-2 gap-2 text-sm"></div>
+<div class="mt-6 bg-slate-900 text-white p-5">
+<div class="text-sm text-slate-400" data-i="c_total"></div>
+<div id="total" class="hd text-3xl sm:text-4xl font-extrabold text-sky-400 mt-1"></div>
+<label class="flex items-start gap-2 mt-4 text-sm cursor-pointer"><input id="inst" type="checkbox" class="mt-1 accent-sky-500"><span data-i="c_inst"></span></label>
+<div id="month" class="mt-2 text-sm text-sky-300 hidden"></div></div>
+<a id="wabtn" target="_blank" class="mt-4 flex items-center justify-center gap-2 bg-sky-600 hover:bg-slate-900 transition text-white font-semibold py-3.5"><span data-ic="chat"></span><span data-i="c_wa"></span></a>
+<p class="text-xs text-slate-400 mt-3" data-i="c_note"></p>
+</div></div></div></section>
+
+<section id="services" class="py-20"><div class="max-w-6xl mx-auto px-4">
+<h2 class="text-3xl sm:text-4xl font-extrabold rv" data-i="s_title"></h2>
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
+<div class="card border border-slate-200 p-6 rv"><span class="text-sky-600" data-ic="window"></span><h3 class="font-bold mt-5" data-i="v1"></h3></div>
+<div class="card border border-slate-200 p-6 rv"><span class="text-sky-600" data-ic="balcony"></span><h3 class="font-bold mt-5" data-i="v2"></h3></div>
+<div class="card border border-slate-200 p-6 rv"><span class="text-sky-600" data-ic="door"></span><h3 class="font-bold mt-5" data-i="v3"></h3></div>
+<div class="card border border-slate-200 p-6 rv"><span class="text-sky-600" data-ic="building"></span><h3 class="font-bold mt-5" data-i="v4"></h3></div></div></div></section>
+
+<section id="works" class="bg-slate-50 py-20"><div class="max-w-6xl mx-auto px-4">
+<h2 class="text-3xl sm:text-4xl font-extrabold rv" data-i="g_title"></h2>
+<div id="gal" class="grid sm:grid-cols-2 gap-5 mt-10"></div></div></section>
+
+<section class="py-20"><div class="max-w-6xl mx-auto px-4">
+<h2 class="text-3xl sm:text-4xl font-extrabold rv" data-i="t_title"></h2>
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
+<div class="rv border-t-2 border-sky-600 pt-5"><span class="text-sky-600" data-ic="tag"></span><div class="font-semibold mt-3" data-i="t1"></div></div>
+<div class="rv border-t-2 border-sky-600 pt-5"><span class="text-sky-600" data-ic="doc"></span><div class="font-semibold mt-3" data-i="t2"></div></div>
+<div class="rv border-t-2 border-sky-600 pt-5"><span class="text-sky-600" data-ic="card"></span><div class="font-semibold mt-3" data-i="t3"></div></div>
+<div class="rv border-t-2 border-sky-600 pt-5"><span class="text-sky-600" data-ic="ruler"></span><div class="font-semibold mt-3" data-i="t4"></div></div></div>
+<h3 class="text-xl font-extrabold mt-16 rv" data-i="p_title"></h3>
+<div class="grid sm:grid-cols-4 gap-4 mt-6">
+<div class="rv bg-slate-50 p-5"><div class="hd text-3xl font-extrabold text-sky-600">01</div><div class="mt-2 text-sm" data-i="p1"></div></div>
+<div class="rv bg-slate-50 p-5"><div class="hd text-3xl font-extrabold text-sky-600">02</div><div class="mt-2 text-sm" data-i="p2"></div></div>
+<div class="rv bg-slate-50 p-5"><div class="hd text-3xl font-extrabold text-sky-600">03</div><div class="mt-2 text-sm" data-i="p3"></div></div>
+<div class="rv bg-slate-50 p-5"><div class="hd text-3xl font-extrabold text-sky-600">04</div><div class="mt-2 text-sm" data-i="p4"></div></div></div>
+</div></section>
+
+<footer id="contacts" class="bg-slate-900 text-slate-300 py-16"><div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-10">
+<div><div class="hd text-white font-extrabold text-xl">АДАМ-ПЛАСТ</div><p class="mt-3 text-sm" data-i="f_about"></p></div>
+<div class="text-sm space-y-3"><div class="flex gap-2"><span class="text-sky-400" data-ic="pin"></span><span>пр. Сарыарка, 15 (ВП 6)</span></div>
+<div class="flex gap-2"><span class="text-sky-400" data-ic="pin"></span><span>ул. Жанибек Тархана, 17 (ВП 4)</span></div></div>
+<div class="text-sm space-y-2"><a href="tel:+77001261441" class="flex gap-2 hover:text-white"><span class="text-sky-400" data-ic="phone"></span>+7 (700) 126-14-41</a>
+<a href="tel:+77781261441" class="flex gap-2 hover:text-white"><span class="text-sky-400" data-ic="phone"></span>+7 (778) 126-14-41</a>
+<a href="tel:+77172626857" class="flex gap-2 hover:text-white"><span class="text-sky-400" data-ic="phone"></span>+7 (7172) 62-68-57</a>
+<a data-wa="measure" target="_blank" class="inline-flex items-center gap-2 mt-3 bg-sky-600 hover:bg-sky-500 text-white px-5 py-3 font-semibold transition"><span data-ic="chat"></span>WhatsApp</a></div></div>
+<div class="max-w-6xl mx-auto px-4 mt-10 pt-6 border-t border-white/10 text-xs text-slate-500">© 2026 АДАМ-ПЛАСТ, Астана</div></footer>
+
+<a data-wa="measure" target="_blank" class="fixed bottom-4 right-4 z-40 w-14 h-14 bg-sky-600 hover:bg-slate-900 transition text-white flex items-center justify-center shadow-lg" aria-label="WhatsApp"><span data-ic="chat"></span></a>
+<div id="lb" class="fixed inset-0 z-50 bg-slate-900/95 hidden items-center justify-center p-4 cursor-zoom-out"><img id="lbi" referrerpolicy="no-referrer" class="max-h-full max-w-full object-contain"></div>
+
+<script>
+const PH=[
+"https://lh3.googleusercontent.com/grass-cs/AL4_8WjCC84IgoWT1KdZg7PS6G4CmJIRBvt2vmwD3qGFjj9ST4wy-Q0imx5Kx7IrYgL2cRgMFscps0reWVM5ZoLwM6GV_c_gbkzRltbzhmGSS27JMsKQc42IHXlR0AXDAB00Hie27Z8i1A58UUPR=k-no",
+"https://lh3.googleusercontent.com/grass-cs/AL4_8WhPvB3CohvSpJHC1k924OlbpB85WfOF-42QiK0aVpkNPZGVtXH9h4-lR739jd6Q2Ex2s9AKVTEByPSgxPA7opFyCjqgj3x_rKKqPZ2gG7L7FJTmCHEVRFfn7yL7LM9phi-sGiU=k-no",
+"https://lh3.googleusercontent.com/grass-cs/AL4_8Wg7r0_VDKZfV6ETsWP30JrfYT2z1fLSFstWy4OJOkdub3TlFVN_4xRY18cxLtPE2ceypfNnv-CSRiSzRM_AQZTwmg-Yq3TG7p8tbhAWwjOcp3TyWlrNA6zc_q3bt1Nw3KHFboYwKw=k-no",
+"https://lh3.googleusercontent.com/grass-cs/AL4_8WiIrjdrIi-c9mBzwwwoP80j_gZQYZksUuNjOAPio3XPO_WRjR1FyIzc76tq5XGRobRQOKJ-5Ml6C6mRrl1piliu9kPpsFaW_7H9J9zU7kjCuCJ-gY8DlDBSZtnNrhuQjwcZ7uLq=k-no"];
+const IC={window:'<rect x="4" y="4" width="16" height="16"/><path d="M12 4v16M4 12h16"/>',balcony:'<rect x="3" y="3" width="18" height="18"/><path d="M3 15h18M9 15v6M15 15v6"/>',door:'<rect x="6" y="3" width="12" height="18"/><path d="M15 12h.01"/>',building:'<path d="M4 21V5l8-2 8 2v16M9 9h2M13 9h2M9 13h2M13 13h2M3 21h18"/>',tag:'<path d="M3 12V3h9l9 9-9 9z"/><circle cx="7.5" cy="7.5" r="1"/>',doc:'<path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h6M9 17h6"/>',card:'<rect x="3" y="6" width="18" height="12"/><path d="M3 10h18"/>',ruler:'<path d="M3 17L17 3l4 4L7 21zM8 12l2 2M11 9l2 2"/>',phone:'<path d="M5 4h4l2 5-2 1a11 11 0 005 5l1-2 5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/>',pin:'<path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>',chat:'<path d="M4 20l1.5-4A8 8 0 1112 20a8 8 0 01-3.5-.8z"/>'};
+document.querySelectorAll('[data-ic]').forEach(e=>e.innerHTML=`<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${IC[e.dataset.ic]}</svg>`);
+
+const D={
+ru:{nav1:"Конструктор",nav2:"Наши работы",nav3:"Услуги",nav4:"Контакты",measure:"Бесплатный замер",tag:"ПРОИЗВОДСТВО И МОНТАЖ · АСТАНА",
+h1:"ТЕПЛЫЕ ПЛАСТИКОВЫЕ ОКНА И БАЛКОНЫ ОТ ПРОИЗВОДИТЕЛЯ В АСТАНЕ",hsub:"Защита от ветра и морозов до -45°C. Рассрочка 0-0-12 и полный пакет документов: счет-фактура, договор.",
+b1:"Рассчитать окно онлайн",b2:"Вызвать замерщика",st1:"защита от мороза",st2:"рассрочка",st3:"выезд замерщика",
+c_title:"Онлайн-конструктор и расчет стоимости в Астане",c_sub:"Соберите окно или балкон, задайте размеры и получите цену в тенге за секунды.",
+c_type:"КОНСТРУКЦИЯ",t_w1:"Одностворчатое окно",t_w2:"Двухстворчатое окно",t_w3:"Трехстворчатое окно",t_bd:"Балконный блок (окно + дверь)",t_lg:"Остекление лоджии",
+c_hint:"Нажимайте на створки чертежа, чтобы менять тип открывания.",s0:"Глухая",s1:"Поворотная",s2:"Поворотно-откидная",c_w:"Ширина",c_h:"Высота",
+c_prof:"ПРОФИЛЬ ПОД КЛИМАТ АСТАНЫ",p_a:"Стандарт",p_as:"3 камеры",p_b:"Зимний Теплый",p_bs:"5 камер, защита от морозов до -45°C",p_c:"Премиум Шумоизоляция",p_cs:"Акустический стеклопакет",
+c_ext:"ДОПОЛНИТЕЛЬНО",e_sill:"Подоконник",e_slope:"Утепленные откосы",e_net:"Москитная сетка",e_ebb:"Отлив",e_inst:"Сложный монтаж/демонтаж",
+c_total:"Ориентировочная стоимость",c_inst:"Доступна рассрочка 0-0-12 (Kaspi / банки)",c_month:"Платеж в месяц",c_wa:"Отправить чертеж и расчет в WhatsApp",c_note:"Точная цена фиксируется после бесплатного замера.",
+s_title:"Направления работы",v1:"Пластиковые окна и витражи",v2:"Остекление и утепление балконов под ключ",v3:"Алюминиевые двери и офисные перегородки",v4:"Остекление коттеджей и коммерческих объектов",
+g_title:"Наши работы в Астане",g1:"Остекление и внутренняя отделка лоджии под ключ — ЖК Астана",g2:"Выносное остекление балкона с усиленным каркасом и утеплением",g3:"Доставка и монтаж многокамерных ПВХ-конструкций от производителя",g4:"Панорамное остекление балкона в многоквартирном доме",
+t_title:"Почему выбирают нас",t1:"Цены напрямую от производителя, без посредников",t2:"Договор и все закрывающие документы, счет-фактура",t3:"Рассрочка 0-0-12",t4:"Бесплатный выезд инженера-замерщика по Астане",
+p_title:"Как мы работаем",p1:"Бесплатный замер",p2:"Расчет и договор",p3:"Производство",p4:"Доставка и монтаж",f_about:"Производство и монтаж пластиковых окон, балконов и витражей в Астане.",
+wa_h:"Здравствуйте! Хочу заказать расчет окна с сайта АДАМ-ПЛАСТ.",wa_t:"Конструкция",wa_s:"Створки",wa_sz:"Размеры",wa_p:"Профиль",wa_e:"Допы",wa_sum:"Итого",wa_m:"Замер: Здравствуйте! Хочу заказать бесплатный замер.",mm:"мм",sh:"Створка"},
+kz:{nav1:"Конструктор",nav2:"Біздің жұмыстар",nav3:"Қызметтер",nav4:"Байланыс",measure:"Тегін өлшеу",tag:"ӨНДІРІС ЖӘНЕ МОНТАЖ · АСТАНА",
+h1:"АСТАНАДАҒЫ ӨНДІРУШІДЕН ЖЫЛЫ ПЛАСТИК ТЕРЕЗЕЛЕР МЕН БАЛКОНДАР",hsub:"Желден және -45°C-қа дейінгі аяздан қорғау. 0-0-12 бөліп төлеу және толық құжаттар пакеті: шот-фактура, шарт.",
+b1:"Терезені онлайн есептеу",b2:"Өлшеушіні шақыру",st1:"аязден қорғау",st2:"бөліп төлеу",st3:"өлшеушінің шығуы",
+c_title:"Астанадағы онлайн-конструктор және құнын есептеу",c_sub:"Терезе немесе балконды құрастырып, өлшемін көрсетіңіз де, бағаны теңгемен бірден алыңыз.",
+c_type:"ҚҰРЫЛЫМ",t_w1:"Бір жақтаулы терезе",t_w2:"Екі жақтаулы терезе",t_w3:"Үш жақтаулы терезе",t_bd:"Балкон блогы (терезе + есік)",t_lg:"Лоджияны әйнектеу",
+c_hint:"Ашылу түрін өзгерту үшін сызбадағы жақтауды басыңыз.",s0:"Саңырау",s1:"Бұрылмалы",s2:"Бұрылмалы-аударылмалы",c_w:"Ені",c_h:"Биіктігі",
+c_prof:"АСТАНА КЛИМАТЫНА АРНАЛҒАН ПРОФИЛЬ",p_a:"Стандарт",p_as:"3 камера",p_b:"Қысқы жылы",p_bs:"5 камера, -45°C-қа дейін аяздан қорғау",p_c:"Премиум шу оқшаулау",p_cs:"Акустикалық әйнек пакеті",
+c_ext:"ҚОСЫМША",e_sill:"Терезе төсеуі",e_slope:"Жылытылған еңіс",e_net:"Масаға қарсы тор",e_ebb:"Су ағызғыш",e_inst:"Күрделі монтаж/демонтаж",
+c_total:"Болжамды құны",c_inst:"0-0-12 бөліп төлеу қолжетімді (Kaspi / банктер)",c_month:"Айлық төлем",c_wa:"Сызба мен есепті WhatsApp-қа жіберу",c_note:"Нақты баға тегін өлшеуден кейін бекітіледі.",
+s_title:"Жұмыс бағыттары",v1:"Пластик терезелер мен витраждар",v2:"Балконды кілтке дейін әйнектеу және жылыту",v3:"Алюминий есіктер мен кеңсе арақабырғалары",v4:"Коттедждер мен коммерциялық объектілерді әйнектеу",
+g_title:"Астанадағы біздің жұмыстар",g1:"Лоджияны кілтке дейін әйнектеу және ішкі әрлеу — Астана ТК",g2:"Күшейтілген қаңқамен және жылытумен балконды шығарып әйнектеу",g3:"Өндірушіден көп камералы ПВХ құрылымдарды жеткізу және монтаждау",g4:"Көппәтерлі үйдегі балконды панорамалық әйнектеу",
+t_title:"Бізді не үшін таңдайды",t1:"Делдалсыз, өндірушіден тікелей бағалар",t2:"Шарт және барлық жабу құжаттары, шот-фактура",t3:"0-0-12 бөліп төлеу",t4:"Астана бойынша инженер-өлшеушінің тегін шығуы",
+p_title:"Біз қалай жұмыс істейміз",p1:"Тегін өлшеу",p2:"Есеп және шарт",p3:"Өндіріс",p4:"Жеткізу және монтаж",f_about:"Астанада пластик терезелер, балкондар және витраждарды өндіру және монтаждау.",
+wa_h:"Сәлеметсіз бе! АДАМ-ПЛАСТ сайтынан терезе есебін тапсырғым келеді.",wa_t:"Құрылым",wa_s:"Жақтаулар",wa_sz:"Өлшемдер",wa_p:"Профиль",wa_e:"Қосымша",wa_sum:"Барлығы",wa_m:"Сәлеметсіз бе! Тегін өлшеу тапсырғым келеді.",mm:"мм",sh:"Жақтау"},
+en:{nav1:"Configurator",nav2:"Our work",nav3:"Services",nav4:"Contacts",measure:"Free measurement",tag:"MANUFACTURING AND INSTALLATION · ASTANA",
+h1:"WARM PVC WINDOWS AND BALCONIES DIRECT FROM THE MANUFACTURER IN ASTANA",hsub:"Protection from wind and frost down to -45°C. 0-0-12 installment and a full document set: invoice and contract.",
+b1:"Calculate your window online",b2:"Book a surveyor",st1:"frost protection",st2:"installment",st3:"surveyor visit",
+c_title:"Online configurator and price calculator for Astana",c_sub:"Build a window or balcony, set the size and get a price in tenge within seconds.",
+c_type:"STRUCTURE",t_w1:"Single-sash window",t_w2:"Double-sash window",t_w3:"Triple-sash window",t_bd:"Balcony unit (window + door)",t_lg:"Loggia glazing",
+c_hint:"Click a sash on the drawing to change how it opens.",s0:"Fixed",s1:"Side-hung",s2:"Tilt and turn",c_w:"Width",c_h:"Height",
+c_prof:"PROFILE FOR ASTANA CLIMATE",p_a:"Standard",p_as:"3 chambers",p_b:"Winter Warm",p_bs:"5 chambers, frost protection down to -45°C",p_c:"Premium Soundproof",p_cs:"Acoustic glazing unit",
+c_ext:"EXTRAS",e_sill:"Window sill",e_slope:"Insulated reveals",e_net:"Insect screen",e_ebb:"Drip sill",e_inst:"Complex install/removal",
+c_total:"Estimated price",c_inst:"0-0-12 installment available (Kaspi / banks)",c_month:"Monthly payment",c_wa:"Send drawing and quote to WhatsApp",c_note:"The final price is fixed after the free measurement.",
+s_title:"What we do",v1:"PVC windows and glazed facades",v2:"Turnkey balcony glazing and insulation",v3:"Aluminium doors and office partitions",v4:"Glazing of cottages and commercial buildings",
+g_title:"Our work in Astana",g1:"Turnkey loggia glazing and interior finishing — Astana residential complex",g2:"Extended balcony glazing with a reinforced frame and insulation",g3:"Delivery and installation of multi-chamber PVC units from the manufacturer",g4:"Panoramic balcony glazing in an apartment building",
+t_title:"Why choose us",t1:"Prices straight from the manufacturer, no middlemen",t2:"Contract and all closing documents, incl. invoice",t3:"0-0-12 installment",t4:"Free engineer visit for measurement across Astana",
+p_title:"How we work",p1:"Free measurement",p2:"Quote and contract",p3:"Production",p4:"Delivery and installation",f_about:"Manufacturing and installation of PVC windows, balconies and glazed facades in Astana.",
+wa_h:"Hello! I would like a window quote from the ADAM-PLAST website.",wa_t:"Structure",wa_s:"Sashes",wa_sz:"Size",wa_p:"Profile",wa_e:"Extras",wa_sum:"Total",wa_m:"Hello! I would like to book a free measurement.",mm:"mm",sh:"Sash"}};
+
+const N={w1:1,w2:2,w3:3,bd:2,lg:4},RATE={a:38000,b:52000,c:68000};
+const S={type:'w2',w:1400,h:1400,prof:'b',st:[],ex:{sill:0,slope:0,net:0,ebb:0,inst:0},inst:false};
+let L='ru';const $=id=>document.getElementById(id),t=k=>D[L][k],fmt=n=>Math.round(n).toLocaleString('ru-RU')+' ₸';
+function reset(){const n=N[S.type];S.st=Array.from({length:n},(_,i)=>S.type=='bd'?(i?1:2):(i==0?2:(i%2?0:1)))}
+function price(){const W=S.w,H=S.h,area=Math.max(W*H/1e6,.5);let p=area*RATE[S.prof];
+S.st.forEach(s=>p+=[0,8000,14000][s]);if(S.type=='bd')p+=25000;
+if(S.ex.sill)p+=9000*W/1000;if(S.ex.slope)p+=8000*(2*H+W)/1000;if(S.ex.net)p+=5000*S.st.filter(s=>s).length;if(S.ex.ebb)p+=4500*W/1000;if(S.ex.inst)p+=18000;
+return Math.round(p/100)*100}
+function draw(){const{w:W,h:H}=S,n=N[S.type],bx=70,by=36,bw=260,bh=240,k=Math.min(bw/W,bh/H),pw=W*k,ph=H*k,x0=bx+(bw-pw)/2,y0=by+(bh-ph)/2;
+const fr=S.type=='bd'?[.55,.45]:Array(n).fill(1/n);let x=x0,o='<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BAE6FD"/><stop offset="1" stop-color="#E0F2FE"/></linearGradient></defs>';
+o+=`<rect x="${x0-5}" y="${y0-5}" width="${pw+10}" height="${ph+10}" fill="#0F172A"/>`;
+fr.forEach((f,i)=>{const sw=pw*f,a=x+4,b=y0+4,w=sw-8,h=ph-8,s=S.st[i],L_=i>=n/2&&n>1?0:1,hx=L_?a:a+w,fx=L_?a+w:a;
+o+=`<g class="sash" data-s="${i}"><rect class="gl" x="${a}" y="${b}" width="${w}" height="${h}" fill="url(#g)" stroke="#0F172A" stroke-width="3"/>`;
+if(s){const hy=b+h/2;o+=`<path class="dash" d="M${fx} ${b} L${hx} ${hy} L${fx} ${b+h}" fill="none" stroke="#0284C7" stroke-width="1.5" stroke-dasharray="6 6"/>`;
+if(s==2)o+=`<path class="dash" d="M${a} ${b+h} L${a+w/2} ${b} L${a+w} ${b+h}" fill="none" stroke="#0284C7" stroke-width="1.5" stroke-dasharray="6 6"/>`;
+o+=`<rect x="${fx+(L_?-8:3)}" y="${b+h/2-12}" width="5" height="24" fill="#0F172A"/>`}
+o+=`<rect x="${x}" y="${y0}" width="${sw}" height="${ph}" fill="transparent"/><text x="${a+w/2}" y="${b+h/2+4}" text-anchor="middle" font-size="9" fill="#0F172A" opacity=".55" style="pointer-events:none">${s?'':t('s0')}</text></g>`;x+=sw});
+const dy=y0+ph+22,dx=x0-22;
+o+=`<path d="M${x0} ${dy}H${x0+pw}M${x0} ${dy-4}v8M${x0+pw} ${dy-4}v8" stroke="#64748B" stroke-width="1"/><text x="${x0+pw/2}" y="${dy+14}" text-anchor="middle" font-size="11" fill="#0F172A">${W} ${t('mm')}</text>`;
+o+=`<path d="M${dx} ${y0}V${y0+ph}M${dx-4} ${y0}h8M${dx-4} ${y0+ph}h8" stroke="#64748B" stroke-width="1"/><text transform="translate(${dx-6} ${y0+ph/2}) rotate(-90)" text-anchor="middle" font-size="11" fill="#0F172A">${H} ${t('mm')}</text>`;
+$('svg').innerHTML=o}
+function calc(){const p=price();$('total').textContent=fmt(p);const m=$('month');m.classList.toggle('hidden',!S.inst);m.textContent=t('c_month')+': '+fmt(p/12)+' × 12';
+const names=S.st.map((s,i)=>`${i+1}) ${t('s'+s)}`).join(', '),ex=Object.keys(S.ex).filter(k=>S.ex[k]).map(k=>t('e_'+k)).join(', ')||'—';
+const msg=[t('wa_h'),`${t('wa_t')}: ${t('t_'+S.type)}`,`${t('wa_s')}: ${names}`,`${t('wa_sz')}: ${S.w} x ${S.h} ${t('mm')}`,`${t('wa_p')}: ${t('p_'+S.prof)} (${t('p_'+S.prof+'s')})`,`${t('wa_e')}: ${ex}`,`${t('wa_sum')}: ${fmt(p)}`+(S.inst?` (0-0-12: ${fmt(p/12)} × 12)`:'')].join('\n');
+$('wabtn').href='https://wa.me/77001261441?text='+encodeURIComponent(msg)}
+function ui(){$('types').innerHTML=Object.keys(N).map(k=>`<button data-t="${k}" class="seg ${k==S.type?'on':''}">${t('t_'+k)}</button>`).join('');
+$('profs').innerHTML=['a','b','c'].map(k=>`<button data-p="${k}" class="seg ${k==S.prof?'on':''}"><b>${t('p_'+k)}</b> <span class="opacity-70 text-xs block">${t('p_'+k+'s')}</span></button>`).join('');
+$('exts').innerHTML=Object.keys(S.ex).map(k=>`<label class="flex items-center gap-2 border border-slate-200 px-3 py-2 cursor-pointer hover:border-sky-600"><input type="checkbox" data-e="${k}" class="accent-sky-600" ${S.ex[k]?'checked':''}>${t('e_'+k)}</label>`).join('');
+$('w').value=$('wn').value=S.w;$('h').value=$('hn').value=S.h;$('inst').checked=S.inst;draw();calc()}
+function setLang(l){L=l;document.documentElement.lang=l==='kz'?'kk':l;document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t(e.dataset.i));
+document.querySelectorAll('[data-wa]').forEach(e=>e.href='https://wa.me/77001261441?text='+encodeURIComponent(t('wa_m')));
+$('lang').querySelectorAll('button').forEach(b=>b.className=b.dataset.l==l?'text-sky-600':'text-slate-500');
+$('gal').innerHTML=PH.map((u,i)=>`<figure class="ph card bg-white border border-slate-200 rv in"><div class="overflow-hidden aspect-[4/3] cursor-zoom-in" data-z="${u}"><img src="${u}" referrerpolicy="no-referrer" loading="lazy" alt="${t('g'+(i+1))}" class="w-full h-full object-cover"></div><figcaption class="p-4 text-sm text-slate-600">${t('g'+(i+1))}</figcaption></figure>`).join('');ui()}
+document.addEventListener('click',e=>{const c=s=>e.target.closest(s);let x;
+if(x=c('[data-l]'))setLang(x.dataset.l);else if(x=c('[data-t]')){S.type=x.dataset.t;reset();ui()}else if(x=c('[data-p]')){S.prof=x.dataset.p;ui()}
+else if(x=c('[data-s]')){const i=+x.dataset.s;S.st[i]=(S.st[i]+1)%3;draw();calc()}
+else if(x=c('[data-z]')){$('lbi').src=x.dataset.z;$('lb').classList.replace('hidden','flex')}else if(c('#lb'))$('lb').classList.replace('flex','hidden')});
+document.addEventListener('keydown',e=>{if(e.key=='Escape')$('lb').classList.replace('flex','hidden')});
+document.addEventListener('change',e=>{if(e.target.dataset.e){S.ex[e.target.dataset.e]=e.target.checked?1:0;calc()}if(e.target.id=='inst'){S.inst=e.target.checked;calc()}});
+const lim=(v,a,b)=>Math.min(b,Math.max(a,+v||a));
+[['w','w',500,6000],['h','h',500,2700]].forEach(([k,f,a,b])=>{$(k).oninput=e=>{S[f]=lim(e.target.value,a,b);$(k+'n').value=S[f];draw();calc()};$(k+'n').onchange=e=>{S[f]=lim(e.target.value,a,b);$(k).value=$(k+'n').value=S[f];draw();calc()}});
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+reset();setLang('ru');
+</script>
+</body>
+</html>
